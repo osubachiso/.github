@@ -29,4 +29,4 @@
 ### Links
 
 - **Org:** `github.com/osubachiso`
-- **Maintainer:** [@hellojuliomoreira](https://github.com/hellojuliomoreira)
+- **Maintainer:** [@juliomoreira](https://github.com/juliomoreira)
